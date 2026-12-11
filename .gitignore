@@ -1,0 +1,6 @@
+.venv/
+airflow/
+artifacts/
+__pycache__/
+*.pkl
+.env
